@@ -14,7 +14,7 @@ uri = 'docker://docker.io/paketobuildpacks/git:1.1.25'
 uri = 'docker://docker.io/paketobuildpacks/go-build:2.4.52'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/go-dist:2.11.6'
+uri = 'docker://docker.io/paketobuildpacks/go-dist:2.12.0'
 
 [[dependencies]]
 uri = 'docker://docker.io/paketobuildpacks/go-mod-vendor:1.1.52'

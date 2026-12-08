@@ -27,7 +27,7 @@ optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/go-dist'
-version = '2.11.6'
+version = '2.12.0'
 
 [[order.group]]
 id = 'paketo-buildpacks/git'
@@ -70,7 +70,7 @@ optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/go-dist'
-version = '2.11.6'
+version = '2.12.0'
 
 [[order.group]]
 id = 'paketo-buildpacks/git'

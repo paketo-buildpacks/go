@@ -11,13 +11,13 @@ uri = 'docker://docker.io/paketobuildpacks/environment-variables:4.12.5'
 uri = 'docker://docker.io/paketobuildpacks/git:1.1.25'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/go-build:2.4.52'
+uri = 'docker://docker.io/paketobuildpacks/go-build:2.4.53'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/go-dist:2.12.0'
+uri = 'docker://docker.io/paketobuildpacks/go-dist:2.12.1'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/go-mod-vendor:1.1.52'
+uri = 'docker://docker.io/paketobuildpacks/go-mod-vendor:1.1.53'
 
 [[dependencies]]
 uri = 'docker://docker.io/paketobuildpacks/image-labels:4.14.9'
@@ -26,7 +26,7 @@ uri = 'docker://docker.io/paketobuildpacks/image-labels:4.14.9'
 uri = 'docker://docker.io/paketobuildpacks/procfile:5.15.10'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/watchexec:3.11.10'
+uri = 'docker://docker.io/paketobuildpacks/watchexec:3.11.11'
 
 [[targets]]
 os = 'linux'
